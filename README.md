@@ -1,3 +1,3 @@
 # Python Training
 
-Learning Python and Data Science.
+Learning Python, Git, and Data Science.
